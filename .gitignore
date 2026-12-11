@@ -1,0 +1,32 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+
+# Test and coverage output
+*.test
+*.out
+coverage/
+coverage.*
+
+# Go workspace
+go.work
+go.work.sum
+
+# Local env and data
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Runtime output written by the client
+quotation.txt
